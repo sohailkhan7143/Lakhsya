@@ -8,7 +8,7 @@
 body {
   margin: 0;
   font-family: 'Poppins', sans-serif;
-  background: url('../images/Ser_bg.jpg') center center / cover no-repeat fixed;
+  background: url('images/Ser_bg.jpg') center center / cover no-repeat fixed;
 }
 
 h1, h2 {
@@ -141,7 +141,7 @@ h1, h2 {
 
 .book-now-top {
   height: 100vh;
-  background: url('../images/weeding-stage.jpg') center/cover no-repeat;
+  background: url('images/weeding-stage.jpg') center/cover no-repeat;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -418,19 +418,19 @@ h1, h2 {
 }
 
 .process-row .process-step:nth-child(1) .process-img::before {
-  background-image: url('../images/Process_1.jpg');
+  background-image: url('images/Process_1.jpg');
 }
 
 .process-row .process-step:nth-child(2) .process-img::before {
-  background-image: url('../images/Process_2.jpg');
+  background-image: url('images/Process_2.jpg');
 }
 
 .process-row .process-step:nth-child(3) .process-img::before {
-  background-image: url('../images/Process_3.jpg');
+  background-image: url('images/Process_3.jpg');
 }
 
 .process-row .process-step:nth-child(4) .process-img::before {
-  background-image: url('../images/Process_4.jpg');
+  background-image: url('images/Process_4.jpg');
 }
 
 .process-img:hover::before {
